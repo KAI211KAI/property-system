@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小区物业管理系统</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app">
+  <!-- 左侧导航 -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><span class="logo-mark">M</span> 物业管理系统</div>
+    <nav class="nav" id="sidebar-nav"></nav>
+  </aside>
+
+  <!-- 主区域 -->
+  <div class="main">
+    <header class="topbar">
+      <div class="crumb" id="crumb">工作台</div>
+      <div class="user">
+        <span class="role-tag" id="user-role"></span>
+        <span id="user-name"></span>
+        <span class="avatar" id="user-avatar"></span>
+        <button class="btn btn-ghost btn-sm" data-action="logout">退出</button>
+      </div>
+    </header>
+    <main class="content" id="view"></main>
+  </div>
+
+  <!-- 模态框 -->
+  <div class="modal-mask" id="modal-mask">
+    <div class="modal" id="modal-body"></div>
+  </div>
+
+  <div id="toast"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/api.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
