@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录 · 小区物业管理系统</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+  <!-- 左侧：系统标识与功能概览 -->
+  <div class="login-hero">
+    <div class="login-brand">
+      <div class="logo-mark">M</div>
+      <h1>小区物业管理系统</h1>
+      <p>面向小区物业日常管理场景的一体化平台</p>
+    </div>
+    <div class="login-features">
+      <div class="feat"><span class="dot">🔧</span><div><b>报修工单闭环</b><span>在线提交、派单、处理、评价全流程流转</span></div></div>
+      <div class="feat"><span class="dot">💰</span><div><b>费用一键缴纳</b><span>账单生成、缴费与欠费清单清晰可查</span></div></div>
+      <div class="feat"><span class="dot">🅿️</span><div><b>车位访客管理</b><span>车位绑定与访客登记在线化</span></div></div>
+      <div class="feat"><span class="dot">🔐</span><div><b>三类角色权限</b><span>管理员、物业、业主各司其职</span></div></div>
+    </div>
+  </div>
+
+  <!-- 右侧：账号密码登录 -->
+  <div class="login-panel">
+    <div class="login-box">
+      <h2>欢迎登录</h2>
+      <div class="sub">请输入账号与密码进入系统</div>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="username">账号</label>
+          <input class="form-control" id="username" autocomplete="username" placeholder="请输入账号">
+        </div>
+        <div class="form-group">
+          <label for="password">密码</label>
+          <input class="form-control" id="password" type="password" autocomplete="current-password" placeholder="请输入密码">
+        </div>
+        <button class="btn btn-primary btn-block" id="login-btn" type="submit">登 录</button>
+      </form>
+      <div class="login-tip">
+        <b>演示账号：</b><br>
+        管理员　admin / admin123<br>
+        物业　　staff01 / staff123<br>
+        业主　　owner01 / owner123
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/mock.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
